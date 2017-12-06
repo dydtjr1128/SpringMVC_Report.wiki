@@ -1,7 +1,7 @@
-#Welcome to the Spring MVC Report wiki!
+# Welcome to the Spring MVC Report wiki!
 
 ***
-##Controller
+## Controller
 <pre>
  컨트롤러 부분은 LoginController, CourseController, HomeController가 있으며
 LoginController는 로그인만을 담당하며, 
@@ -14,27 +14,27 @@ CourseController는 6개의 리퀘스트를 처리하는 부분으로 나뉘어 
 6.showCourseByNextSemester
 </pre>
 
-##Model
+## Model
 <pre>
 
 </pre>
 
-##View
+## View
 <pre>
 
 </pre>
 
-##Dao
+## Dao
 <pre>
 
 </pre>
 
-##Service
+## Service
 <pre>
 
 </pre>
 
-##Filter
+## Filter
 <pre>
 
 </pre>
