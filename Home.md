@@ -1,5 +1,4 @@
-# Welcome to the Spring MVC Report wiki!
-# By 1392080 최용석
+# Welcome to the Spring MVC Report wiki! <br> By 1392080 최용석
 
 
 ## Controller
