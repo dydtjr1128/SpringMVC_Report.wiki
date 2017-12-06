@@ -68,7 +68,7 @@ CourseService는 CourseDao의 직접적인 접근을 대신해 서비스 해주�
 <pre>
 CourseFilter는 로그인하지 않은 부분을 로그인을 통해 접근 할 수 있도록 도와주는 필터 역할을 합니다.
 
-<security:intercept-url pattern="/viewCourse/**" access="isAuthenticated()" />
+'<security:intercept-url pattern="/viewCourse/**" access="isAuthenticated()" />'
 
 부분을 이용하여 로그인해야만 접근 가능하도록 작성하였습니다.
 </pre>
