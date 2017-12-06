@@ -33,6 +33,7 @@ CourseBySemester는 학기별 이수학점을 관리하는 모델입니다.
 
 ## View
 <pre>
+createCourse.jsp : 2018년 예상 코스 등록부분
 
 </pre>
 
